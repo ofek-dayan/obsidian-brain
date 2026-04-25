@@ -1,0 +1,14 @@
+{
+  "name": "obsidian-brain",
+  "owner": {
+    "name": "Ofek Dayan"
+  },
+  "plugins": [
+    {
+      "name": "obsidian-brain",
+      "source": "./",
+      "description": "Obsidian second brain — persistent memory for Claude Code via Obsidian running in Docker",
+      "version": "1.0.0"
+    }
+  ]
+}
